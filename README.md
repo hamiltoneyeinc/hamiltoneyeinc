@@ -4,6 +4,7 @@ Independent researcher publishing machine-checked proofs in pure-kernel **Lean 4
 
 - **Research Overview & Write-Ups:** [hamiltoneyeinc.github.io](https://hamiltoneyeinc.github.io/)
 - **Full Archive & Evergreen Zenodo Concept DOI Index:** [`verified-research`](https://github.com/hamiltoneyeinc/verified-research)
+- **ORCID:** [`0009-0007-5367-8615`](https://orcid.org/0009-0007-5367-8615)
 - **Public Research Contact:** `christopherhamiltonresearch@gmail.com`
 
 ---
